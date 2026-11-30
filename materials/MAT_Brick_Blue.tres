@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dy5vdpg3exh3q"]
+
+[ext_resource type="Texture2D" uid="uid://dekf0s4q70owl" path="res://assets/sbs_Tiny_Texture_Pack_512x512/Bricks/Brick 3 - 512x512.png" id="1_adlcd"]
+
+[resource]
+albedo_color = Color(0.60240287, 0.66486174, 0.8190625, 1)
+albedo_texture = ExtResource("1_adlcd")
+uv1_scale = Vector3(0.475, 0.475, 0.475)
+uv1_triplanar = true

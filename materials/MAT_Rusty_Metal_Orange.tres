@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://crspney60x3eg"]
+
+[ext_resource type="Texture2D" uid="uid://cb2fcyu25piay" path="res://assets/PSX Textures/512x512/Metal/PTP-Metal_08-512x512.png" id="1_yc0l4"]
+
+[resource]
+albedo_color = Color(0.84, 0.62286, 0.44519997, 1)
+albedo_texture = ExtResource("1_yc0l4")
+uv1_scale = Vector3(0.605, 0.605, 0.605)
+uv1_triplanar = true

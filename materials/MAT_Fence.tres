@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cyqn51r2k3s5u"]
+
+[ext_resource type="Texture2D" uid="uid://44chbp3j5ba" path="res://assets/Fence.png" id="1_rcxbn"]
+
+[resource]
+transparency = 1
+albedo_texture = ExtResource("1_rcxbn")
+uv1_triplanar = true
+uv1_triplanar_sharpness = 5.6568627

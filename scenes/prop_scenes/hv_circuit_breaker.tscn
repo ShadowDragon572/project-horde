@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://dsf670upy5jnq"]
+
+[ext_resource type="Material" uid="uid://crspney60x3eg" path="res://materials/MAT_Rusty_Metal_Orange.tres" id="1_tonn2"]
+[ext_resource type="Material" uid="uid://j4eb33xxh0hr" path="res://materials/MAT_Stone.tres" id="2_kx1pt"]
+
+[node name="HV Circuit Breaker" type="CSGCombiner3D" unique_id=1726120219]
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="." unique_id=1020261960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9029243, 0)
+size = Vector3(10, 5, 6)
+material = ExtResource("1_tonn2")
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="." unique_id=1055929837]
+size = Vector3(9, 1, 5)
+material = ExtResource("1_tonn2")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=1494822270]
+transform = Transform3D(1, 0, 0, 0, 0.9396926, -0.34202012, 0, 0.34202012, 0.9396926, 0, 7.515, 2)
+height = 6.1939697
+sides = 16
+material = ExtResource("2_kx1pt")
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="." unique_id=1398793795]
+transform = Transform3D(-1, 2.990035e-08, 8.2150535e-08, 0, 0.93969274, -0.34202015, -8.7422784e-08, -0.34202015, -0.93969274, 0, 7.515, -2)
+height = 6.1939697
+sides = 16
+material = ExtResource("2_kx1pt")
+
+[node name="CSGCylinder3D3" type="CSGCylinder3D" parent="." unique_id=538008864]
+transform = Transform3D(1, 0, 0, 0, 0.9396926, -0.34202012, 0, 0.34202012, 0.9396926, 3, 7.5153875, 2)
+height = 6.1939697
+sides = 16
+material = ExtResource("2_kx1pt")
+
+[node name="CSGCylinder3D4" type="CSGCylinder3D" parent="." unique_id=53927]
+transform = Transform3D(-1, 2.990035e-08, 8.2150535e-08, 0, 0.93969274, -0.34202015, -8.7422784e-08, -0.34202015, -0.93969274, 3, 7.5153875, -2)
+height = 6.1939697
+sides = 16
+material = ExtResource("2_kx1pt")
+
+[node name="CSGCylinder3D5" type="CSGCylinder3D" parent="." unique_id=234366790]
+transform = Transform3D(1, 0, 0, 0, 0.9396926, -0.34202012, 0, 0.34202012, 0.9396926, -3, 7.5153875, 2)
+height = 6.1939697
+sides = 16
+material = ExtResource("2_kx1pt")
+
+[node name="CSGCylinder3D6" type="CSGCylinder3D" parent="." unique_id=773621650]
+transform = Transform3D(-1, 2.990035e-08, 8.2150535e-08, 0, 0.93969274, -0.34202015, -8.7422784e-08, -0.34202015, -0.93969274, -3, 7.5153875, -2)
+height = 6.1939697
+sides = 16
+material = ExtResource("2_kx1pt")

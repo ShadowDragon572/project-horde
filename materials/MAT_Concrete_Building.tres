@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dtmrmhslt81ce"]
+
+[ext_resource type="Texture2D" uid="uid://dghobhhue75ox" path="res://assets/PSX Textures/512x512/Concrete/PTP-Concrete_07-512x512.png" id="1_vlrrq"]
+
+[resource]
+albedo_texture = ExtResource("1_vlrrq")
+uv1_scale = Vector3(-0.265, -0.265, -0.265)
+uv1_triplanar = true

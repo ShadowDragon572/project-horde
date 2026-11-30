@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bbj58ytnw6ay1"]
+
+[ext_resource type="Texture2D" uid="uid://ipdu002bo20p" path="res://assets/sbs_Tiny_Texture_Pack_512x512/Wood/Wood 24 - 512x512.png" id="1_qibu7"]
+
+[resource]
+albedo_color = Color(0.47, 0.35759166, 0.3055, 1)
+albedo_texture = ExtResource("1_qibu7")
+uv1_scale = Vector3(0.715, 0.715, 0.715)
+uv1_triplanar = true
