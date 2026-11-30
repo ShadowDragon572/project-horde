@@ -132,6 +132,12 @@ size = Vector3(0.34208983, 27.736572, 8.681885)
 [sub_resource type="BoxShape3D" id="BoxShape3D_b0lrq"]
 size = Vector3(0.34208983, 39.848755, 32.782227)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_c0qwc"]
+size = Vector3(6.375, 14.638916, 4.775635)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oxhq1"]
+size = Vector3(6.0803223, 14.638916, 10.644531)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5ro2l"]
 transparency = 1
 albedo_color = Color(3.85046e-07, 0.6259183, 0.31053784, 0.4745098)
@@ -174,6 +180,198 @@ navigation_mesh = SubResource("NavigationMesh_rg8a4")
 
 [node name="Main" type="CSGCombiner3D" parent="NavigationRegion3D" unique_id=401527394]
 use_collision = true
+
+[node name="InvisibleCollision" type="Node3D" parent="NavigationRegion3D/Main" unique_id=322678588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.6236, 1.0290534, -28.569038)
+
+[node name="StaticBodyWall" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=631441925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall" unique_id=362734916]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_tovoq")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall2" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=916940371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 10.717979, 0, -5.908928)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall2" unique_id=67605869]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_p06pl")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall3" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=1823306822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 33.148537, 0, -5.908928)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall3" unique_id=657464354]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_djur4")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall4" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=258713799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 10.717979, 0, 4.3922405)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall4" unique_id=1093880756]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_p06pl")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall5" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=331620232]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 33.148537, 0, 4.3922405)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall5" unique_id=240607668]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_djur4")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall6" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=1847416357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 21.343891, 2.354359, -0.7214947)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall6" unique_id=1919529269]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_x1vso")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall7" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=281804151]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 27.103384, 2.354359, -0.7214947)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall7" unique_id=1754760189]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_x1vso")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall8" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=1432126918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 50.404034, 2.354359, -12.169338)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall8" unique_id=736505592]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_x1vso")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall9" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=1292601566]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 56.16352, 2.354359, -12.169338)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall9" unique_id=793182244]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_x1vso")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall10" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=1141034673]
+transform = Transform3D(-4.371139e-08, 0, 0.99999994, 0, 1, 0, -1, 0, -4.3711385e-08, 44.211246, 2.354359, 20.458075)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall10" unique_id=1936803834]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_x1vso")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall11" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=518611631]
+transform = Transform3D(-4.371139e-08, 0, 0.99999994, 0, 1, 0, -1, 0, -4.3711385e-08, 44.211246, 2.354359, 14.698586)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall11" unique_id=933689990]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_x1vso")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall12" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=1068197565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 44.718475, 0, -17.328297)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall12" unique_id=980413033]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0.026916504, 0, 0)
+shape = SubResource("BoxShape3D_1t8yx")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall13" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=31694976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 56.92015, 0, -17.328297)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall13" unique_id=1661385891]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_s46yy")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall14" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=115046960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 56.92015, 0, -7.02697)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall14" unique_id=451493308]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_2rvrp")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall15" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=2104045616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 49.81226, 0, -7.02697)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall15" unique_id=619362846]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_bs33u")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall16" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=719142942]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 38.020203, 0, -13.349495)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall16" unique_id=1664849364]
+transform = Transform3D(-7.351371e-08, 0, 1, 0, 1, 0, -1, 0, -1.3909131e-08, 1.0524998, 0, 1.723999)
+shape = SubResource("BoxShape3D_rqace")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall17" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=2039675656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 38.020203, 0, -13.349495)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall17" unique_id=448047028]
+transform = Transform3D(-7.351371e-08, 0, 1, 0, 1, 0, -1, 0, -1.3909131e-08, 1.0524998, 0, 1.723999)
+shape = SubResource("BoxShape3D_vp28w")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall18" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=1831178109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 38.020203, 0, 7.6143265)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall18" unique_id=1315409243]
+transform = Transform3D(-7.351371e-08, 0, 1, 0, 1, 0, -1, 0, -1.3909167e-08, 1.0524998, 0, 1.723999)
+shape = SubResource("BoxShape3D_vp28w")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall19" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=1053234890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 38.020203, 0, 25.6538)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall19" unique_id=2138645604]
+transform = Transform3D(-7.351371e-08, 0, 1, 0, 1, 0, -1, 0, -1.3909224e-08, 1.0524998, 0, 1.7240005)
+shape = SubResource("BoxShape3D_yrabr")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall20" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=532177973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 49.360535, 0, 3.944151)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall20" unique_id=1374394784]
+transform = Transform3D(-7.351371e-08, 0, 1, 0, 1, 0, -1, 0, -1.3909296e-08, -7.8201294e-05, -0.019874573, -0.18280792)
+shape = SubResource("BoxShape3D_14kai")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall21" type="StaticBody3D" parent="NavigationRegion3D/Main/InvisibleCollision" unique_id=191198602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 49.360535, 0, 27.926918)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Main/InvisibleCollision/StaticBodyWall21" unique_id=1151152066]
+transform = Transform3D(-7.351371e-08, 0, 1, 0, 1, 0, -1, 0, -1.3909349e-08, -7.8201294e-05, -0.019874573, -0.18280804)
+shape = SubResource("BoxShape3D_664p0")
+debug_color = Color(0.88, 0, 0, 0.41960785)
 
 [node name="MainFloor" type="CSGBox3D" parent="NavigationRegion3D/Main" unique_id=556378622]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -7.0158205, 0)
@@ -609,198 +807,6 @@ depth = 4.0
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 5.9033685, 2.0356448, -54.87951)
 polygon = PackedVector2Array(-3.2457762, -1.0403428, 2.4866729, 2.566353, 2.5106788, -1.0499723)
 depth = 4.0
-
-[node name="InvisibleCollision" type="Node3D" parent="NavigationRegion3D" unique_id=322678588]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.6236, 1.0290534, -28.569038)
-
-[node name="StaticBodyWall" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=631441925]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall" unique_id=362734916]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_tovoq")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall2" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=916940371]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 10.717979, 0, -5.908928)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall2" unique_id=67605869]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_p06pl")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall3" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=1823306822]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 33.148537, 0, -5.908928)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall3" unique_id=657464354]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_djur4")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall4" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=258713799]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 10.717979, 0, 4.3922405)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall4" unique_id=1093880756]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_p06pl")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall5" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=331620232]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 33.148537, 0, 4.3922405)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall5" unique_id=240607668]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_djur4")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall6" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=1847416357]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 21.343891, 2.354359, -0.7214947)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall6" unique_id=1919529269]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_x1vso")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall7" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=281804151]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 27.103384, 2.354359, -0.7214947)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall7" unique_id=1754760189]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_x1vso")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall8" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=1432126918]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 50.404034, 2.354359, -12.169338)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall8" unique_id=736505592]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_x1vso")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall9" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=1292601566]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 56.16352, 2.354359, -12.169338)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall9" unique_id=793182244]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_x1vso")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall10" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=1141034673]
-transform = Transform3D(-4.371139e-08, 0, 0.99999994, 0, 1, 0, -1, 0, -4.3711385e-08, 44.211246, 2.354359, 20.458075)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall10" unique_id=1936803834]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_x1vso")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall11" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=518611631]
-transform = Transform3D(-4.371139e-08, 0, 0.99999994, 0, 1, 0, -1, 0, -4.3711385e-08, 44.211246, 2.354359, 14.698586)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall11" unique_id=933689990]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_x1vso")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall12" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=1068197565]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 44.718475, 0, -17.328297)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall12" unique_id=980413033]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0.026916504, 0, 0)
-shape = SubResource("BoxShape3D_1t8yx")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall13" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=31694976]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 56.92015, 0, -17.328297)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall13" unique_id=1661385891]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_s46yy")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall14" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=115046960]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 56.92015, 0, -7.02697)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall14" unique_id=451493308]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_2rvrp")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall15" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=2104045616]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 49.81226, 0, -7.02697)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall15" unique_id=619362846]
-transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0, 0)
-shape = SubResource("BoxShape3D_bs33u")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall16" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=719142942]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 38.020203, 0, -13.349495)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall16" unique_id=1664849364]
-transform = Transform3D(-7.351371e-08, 0, 1, 0, 1, 0, -1, 0, -1.3909131e-08, 1.0524998, 0, 1.723999)
-shape = SubResource("BoxShape3D_rqace")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall17" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=2039675656]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 38.020203, 0, -13.349495)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall17" unique_id=448047028]
-transform = Transform3D(-7.351371e-08, 0, 1, 0, 1, 0, -1, 0, -1.3909131e-08, 1.0524998, 0, 1.723999)
-shape = SubResource("BoxShape3D_vp28w")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall18" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=1831178109]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 38.020203, 0, 7.6143265)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall18" unique_id=1315409243]
-transform = Transform3D(-7.351371e-08, 0, 1, 0, 1, 0, -1, 0, -1.3909167e-08, 1.0524998, 0, 1.723999)
-shape = SubResource("BoxShape3D_vp28w")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall19" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=1053234890]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 38.020203, 0, 25.6538)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall19" unique_id=2138645604]
-transform = Transform3D(-7.351371e-08, 0, 1, 0, 1, 0, -1, 0, -1.3909224e-08, 1.0524998, 0, 1.7240005)
-shape = SubResource("BoxShape3D_yrabr")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall20" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=532177973]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 49.360535, 0, 3.944151)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall20" unique_id=1374394784]
-transform = Transform3D(-7.351371e-08, 0, 1, 0, 1, 0, -1, 0, -1.3909296e-08, -7.8201294e-05, -0.019874573, -0.18280792)
-shape = SubResource("BoxShape3D_14kai")
-debug_color = Color(0.88, 0, 0, 0.41960785)
-
-[node name="StaticBodyWall21" type="StaticBody3D" parent="NavigationRegion3D/InvisibleCollision" unique_id=191198602]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 49.360535, 0, 27.926918)
-physics_material_override = SubResource("PhysicsMaterial_8xm7q")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/InvisibleCollision/StaticBodyWall21" unique_id=1151152066]
-transform = Transform3D(-7.351371e-08, 0, 1, 0, 1, 0, -1, 0, -1.3909349e-08, -7.8201294e-05, -0.019874573, -0.18280804)
-shape = SubResource("BoxShape3D_664p0")
-debug_color = Color(0.88, 0, 0, 0.41960785)
 
 [node name="Area2" type="CSGCombiner3D" parent="NavigationRegion3D" unique_id=214831169]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.445995, 0, 37.564953)
@@ -3300,8 +3306,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.479561, -1.3381834, 13.342
 size = Vector3(1, 1.3, 0.3)
 
 [node name="CSGBox3D14" type="CSGBox3D" parent="NavigationRegion3D/Area5/Building/Floor1" unique_id=2038929153]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8902283, -0.6364231, 10.675468)
-size = Vector3(7.6760864, 2.7838326, 4.4372435)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8902283, -0.6364231, 10.832821)
+size = Vector3(7.6760864, 2.7838326, 4.7519503)
 
 [node name="CSGBox3D15" type="CSGBox3D" parent="NavigationRegion3D/Area5/Building/Floor1" unique_id=1795460049]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45957947, -0.8176718, 8.033211)
@@ -4082,6 +4088,33 @@ physics_material_override = SubResource("PhysicsMaterial_8xm7q")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Area5/InvisibleCollision/StaticBodyWall8" unique_id=124039548]
 transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, -35.538887, -5.509659, 0)
 shape = SubResource("BoxShape3D_b0lrq")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall9" type="StaticBody3D" parent="NavigationRegion3D/Area5/InvisibleCollision" unique_id=941192994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, -29.171288, -13.487989, -18.233078)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Area5/InvisibleCollision/StaticBodyWall9" unique_id=989151314]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0, 0.5464325, 0)
+shape = SubResource("BoxShape3D_c0qwc")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall10" type="StaticBody3D" parent="NavigationRegion3D/Area5/InvisibleCollision" unique_id=111876642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 7.464966, -13.487989, -19.104626)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Area5/InvisibleCollision/StaticBodyWall10" unique_id=1360240519]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, -2.7581635, -3.9551926, 0.35912704)
+shape = SubResource("BoxShape3D_oxhq1")
+debug_color = Color(0.88, 0, 0, 0.41960785)
+
+[node name="StaticBodyWall11" type="StaticBody3D" parent="NavigationRegion3D/Area5/InvisibleCollision" unique_id=1844914586]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 7.464966, -13.487989, -39.77279)
+physics_material_override = SubResource("PhysicsMaterial_8xm7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Area5/InvisibleCollision/StaticBodyWall11" unique_id=1857236220]
+transform = Transform3D(1, 0, -2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, -2.7581635, -3.9551926, 0.35912704)
+shape = SubResource("BoxShape3D_oxhq1")
 debug_color = Color(0.88, 0, 0, 0.41960785)
 
 [node name="CSGCylinder3D" type="CSGCylinder3D" parent="NavigationRegion3D/Area5" unique_id=961223701]
