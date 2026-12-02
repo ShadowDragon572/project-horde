@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dmgkf3m42f8w1"]
 
-[ext_resource type="PackedScene" uid="uid://xv6mshb47k0y" path="res://assets/meshes/quaternius_streetlight.glb" id="1_hiv32"]
+[ext_resource type="PackedScene" uid="uid://xv6mshb47k0y" path="res://assets/meshes/props/quaternius_streetlight.glb" id="1_hiv32"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hiv32"]
 emission_enabled = true

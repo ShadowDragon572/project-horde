@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://xv6mshb47k0y"
-path="res://.godot/imported/quaternius_streetlight.glb-da348da4d6d51766b2ae136864c0b6bc.scn"
+uid="uid://cmjdgdpxgowj6"
+path="res://.godot/imported/flare.glb-000156865fa92c19d9f24db8c9f9e666.scn"
 
 [deps]
 
-source_file="res://assets/meshes/quaternius_streetlight.glb"
-dest_files=["res://.godot/imported/quaternius_streetlight.glb-da348da4d6d51766b2ae136864c0b6bc.scn"]
+source_file="res://assets/meshes/props/flare.glb"
+dest_files=["res://.godot/imported/flare.glb-000156865fa92c19d9f24db8c9f9e666.scn"]
 
 [params]
 

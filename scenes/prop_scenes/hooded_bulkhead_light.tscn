@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bco1i3fsc5r4k"]
+
+[ext_resource type="PackedScene" uid="uid://bi41xy4ikeu0x" path="res://assets/meshes/props/hooded_bulkhead_light/low_poly_psx_wall_lamp.glb" id="1_rqi0j"]
+
+[node name="HoodedBulkheadLight" unique_id=1134682205 instance=ExtResource("1_rqi0j")]
+
+[node name="745e1ebfc85c4d6ca49c3219c944e42d_fbx" parent="Sketchfab_model" parent_id_path=PackedInt32Array(1794324843) index="0" unique_id=187473586]
+transform = Transform3D(0.03, 0, 0, 0, -1.3113416e-09, -0.03, 0, 0.03, -1.3113416e-09, 0, 0, 0)
+
+[node name="Cube_Material_0" parent="Sketchfab_model/745e1ebfc85c4d6ca49c3219c944e42d_fbx/RootNode/Cube" parent_id_path=PackedInt32Array(1400189144) index="0" unique_id=361534673]
+cast_shadow = 0
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Sketchfab_model" parent_id_path=PackedInt32Array(1794324843) index="1" unique_id=292866546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15249678, 0)
+light_color = Color(0.98, 0.83104, 0.60760003, 1)
+light_energy = 3.0
+shadow_enabled = true
+omni_range = 8.0
+omni_attenuation = 0.8

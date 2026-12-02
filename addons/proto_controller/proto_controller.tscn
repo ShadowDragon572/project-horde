@@ -80,10 +80,12 @@ transform = Transform3D(1, 1.489429e-09, 1.131334e-08, 1.489429e-09, 0.9659258, 
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Head/Camera3D/ViewModel/HandLeft/ArmModel" unique_id=1944824182]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05811155, 0)
+cast_shadow = 0
 mesh = SubResource("CapsuleMesh_5ro2l")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="Head/Camera3D/ViewModel/HandLeft/ArmModel" unique_id=123677123]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.17853957, 0)
+cast_shadow = 0
 mesh = SubResource("BoxMesh_5ro2l")
 
 [node name="FireSound" type="AudioStreamPlayer" parent="Head/Camera3D/ViewModel/HandLeft" unique_id=1796840961]
@@ -106,10 +108,12 @@ transform = Transform3D(1, 0, 0, 0, 0.96592575, 0.258819, 0, -0.258819, 0.965925
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Head/Camera3D/ViewModel/HandRight/ArmModel" unique_id=1091867091]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05811155, 0)
+cast_shadow = 0
 mesh = SubResource("CapsuleMesh_5ro2l")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="Head/Camera3D/ViewModel/HandRight/ArmModel" unique_id=28336808]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.17853957, 0)
+cast_shadow = 0
 mesh = SubResource("BoxMesh_5ro2l")
 
 [node name="FireSound" type="AudioStreamPlayer" parent="Head/Camera3D/ViewModel/HandRight" unique_id=765575260]

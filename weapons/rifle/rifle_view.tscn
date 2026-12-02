@@ -4,6 +4,7 @@
 
 [node name="RifleMesh" type="MeshInstance3D" unique_id=1993784545]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+cast_shadow = 0
 mesh = ExtResource("1_1w1vi")
 
 [node name="Muzzle" type="Marker3D" parent="." unique_id=1383199889]

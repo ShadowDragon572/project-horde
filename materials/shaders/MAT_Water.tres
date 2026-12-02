@@ -1,0 +1,22 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://8i3lqe6vqtj8"]
+
+[ext_resource type="Shader" uid="uid://c12hobsweb0yo" path="res://materials/shaders/water.gdshader" id="1_fxd2h"]
+[ext_resource type="Texture2D" uid="uid://baax4y75r1asc" path="res://assets/clear+sea+water-2048x2048.png" id="2_grocv"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_fxd2h")
+shader_parameter/albedo = Color(0.48, 0.48, 0.48, 1)
+shader_parameter/water_texture1 = ExtResource("2_grocv")
+shader_parameter/water_texture2 = ExtResource("2_grocv")
+shader_parameter/scroll_speed1 = Vector2(0.05, 0)
+shader_parameter/scroll_speed2 = Vector2(-0.03, 0)
+shader_parameter/blend_factor = 0.5
+shader_parameter/scale1 = Vector2(4, 6)
+shader_parameter/scale2 = Vector2(4, 6)
+shader_parameter/wave_strength = 0.05
+shader_parameter/wave_scale = 0.02
+shader_parameter/pixelation_level = 128
+shader_parameter/FoamSize = 0.5
+shader_parameter/WaterOpacity = 1.0
+shader_parameter/FoamGlowIntensity = 0.125

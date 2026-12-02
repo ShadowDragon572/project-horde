@@ -1,0 +1,230 @@
+[gd_scene format=3 uid="uid://dx5yh0j2ypmk7"]
+
+[ext_resource type="Material" uid="uid://by7d3g1v7o6yk" path="res://materials/MAT_Concrete_Green_Floor.tres" id="1_j5x71"]
+[ext_resource type="Material" uid="uid://b75gmaiw8344" path="res://materials/MAT_Rusty_Metal.tres" id="2_jpysu"]
+
+[node name="Scaffolding" type="CSGCombiner3D" unique_id=987221737]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1683671117]
+size = Vector3(6, 2, 9.6)
+material = ExtResource("1_j5x71")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=1210589772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0, 4.1)
+height = 29.2
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="." unique_id=265246392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3, 0, 4.1)
+height = 29.2
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D5" type="CSGCylinder3D" parent="." unique_id=689606254]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, -10, 4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D25" type="CSGCylinder3D" parent="." unique_id=263388623]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, -12.25, 4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D6" type="CSGCylinder3D" parent="." unique_id=1716445888]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, -5.5, 4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D27" type="CSGCylinder3D" parent="." unique_id=52898496]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, -3.25, 4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D13" type="CSGCylinder3D" parent="." unique_id=1712298802]
+transform = Transform3D(4.440892e-15, 5.9604645e-08, 0.9999999, -0.86602545, 0.50000006, -2.9802322e-08, -0.5000001, -0.8660253, 5.1619136e-08, 2.2999992, -7.75, 0)
+radius = 0.25
+height = 10.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D14" type="CSGCylinder3D" parent="." unique_id=607890413]
+transform = Transform3D(-2.1855694e-08, 3.785517e-08, 0.9999999, 0.86602557, 0.49999994, 0, -0.5, 0.8660254, -4.3711385e-08, 2.2999992, -7.75, 0)
+radius = 0.25
+height = 10.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D21" type="CSGCylinder3D" parent="." unique_id=1145744894]
+transform = Transform3D(4.440892e-15, 5.9604645e-08, 0.9999999, -0.86602545, 0.50000006, -2.9802322e-08, -0.5000001, -0.8660253, 5.1619136e-08, 2.2999992, 7.75, 0)
+radius = 0.25
+height = 10.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D22" type="CSGCylinder3D" parent="." unique_id=1468699240]
+transform = Transform3D(-2.1855694e-08, 3.785517e-08, 0.9999999, 0.86602557, 0.49999994, 0, -0.5, 0.8660254, -4.3711385e-08, 2.2999992, 7.75, 0)
+radius = 0.25
+height = 10.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D15" type="CSGCylinder3D" parent="." unique_id=75816669]
+transform = Transform3D(4.440892e-15, 5.9604645e-08, 0.9999999, -0.86602545, 0.50000006, -2.9802322e-08, -0.5000001, -0.8660253, 5.1619136e-08, 2.2999992, -3.2, 0)
+radius = 0.25
+height = 10.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D16" type="CSGCylinder3D" parent="." unique_id=560121432]
+transform = Transform3D(-2.1855694e-08, 3.785517e-08, 0.9999999, 0.86602557, 0.49999994, 0, -0.5, 0.8660254, -4.3711385e-08, 2.2999992, -3.2, 0)
+radius = 0.25
+height = 10.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D19" type="CSGCylinder3D" parent="." unique_id=879455405]
+transform = Transform3D(4.440892e-15, 5.9604645e-08, 0.9999999, -0.86602545, 0.50000006, -2.9802322e-08, -0.5000001, -0.8660253, 5.1619136e-08, 2.2999992, 3.2, 0)
+radius = 0.25
+height = 10.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D20" type="CSGCylinder3D" parent="." unique_id=287177372]
+transform = Transform3D(-2.1855694e-08, 3.785517e-08, 0.9999999, 0.86602557, 0.49999994, 0, -0.5, 0.8660254, -4.3711385e-08, 2.2999992, 3.2, 0)
+radius = 0.25
+height = 10.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D17" type="CSGCylinder3D" parent="." unique_id=808143562]
+transform = Transform3D(4.440892e-15, 5.9604645e-08, 0.9999999, -0.86602545, 0.50000006, -2.9802322e-08, -0.5000001, -0.8660253, 5.1619136e-08, 2.2999992, -12, 0)
+radius = 0.25
+height = 10.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D18" type="CSGCylinder3D" parent="." unique_id=1712880631]
+transform = Transform3D(-2.1855694e-08, 3.785517e-08, 0.9999999, 0.86602557, 0.49999994, 0, -0.5, 0.8660254, -4.3711385e-08, 2.2999992, -12, 0)
+radius = 0.25
+height = 10.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D23" type="CSGCylinder3D" parent="." unique_id=853516187]
+transform = Transform3D(4.440892e-15, 5.9604645e-08, 0.9999999, -0.86602545, 0.50000006, -2.9802322e-08, -0.5000001, -0.8660253, 5.1619136e-08, 2.2999992, 12, 0)
+radius = 0.25
+height = 10.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D24" type="CSGCylinder3D" parent="." unique_id=1497761853]
+transform = Transform3D(-2.1855694e-08, 3.785517e-08, 0.9999999, 0.86602557, 0.49999994, 0, -0.5, 0.8660254, -4.3711385e-08, 2.2999992, 12, 0)
+radius = 0.25
+height = 10.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D7" type="CSGCylinder3D" parent="." unique_id=1941952527]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, 10, 4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D31" type="CSGCylinder3D" parent="." unique_id=1676241995]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, 12.25, 4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D8" type="CSGCylinder3D" parent="." unique_id=1401385834]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, 5.5, 4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D29" type="CSGCylinder3D" parent="." unique_id=1883105221]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, 3.25, 4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D9" type="CSGCylinder3D" parent="." unique_id=1004131634]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, -10, -4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D26" type="CSGCylinder3D" parent="." unique_id=665908252]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, -12.25, -4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D10" type="CSGCylinder3D" parent="." unique_id=2140936070]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, -5.5, -4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D28" type="CSGCylinder3D" parent="." unique_id=1890385551]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, -3.25, -4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D11" type="CSGCylinder3D" parent="." unique_id=1832955214]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, 10, -4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D32" type="CSGCylinder3D" parent="." unique_id=183115647]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, 12.25, -4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D12" type="CSGCylinder3D" parent="." unique_id=1019904062]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, 5.5, -4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D30" type="CSGCylinder3D" parent="." unique_id=334552512]
+transform = Transform3D(7.4505806e-08, 1.0000001, 0, -1.0000001, 7.4505806e-08, 0, 0, 0, 1, 0, 3.25, -4.1)
+radius = 0.25
+height = 5.0
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D3" type="CSGCylinder3D" parent="." unique_id=915132754]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0, -4.1)
+height = 29.2
+sides = 16
+material = ExtResource("2_jpysu")
+
+[node name="CSGCylinder3D4" type="CSGCylinder3D" parent="." unique_id=906464275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3, 0, -4.1)
+height = 29.2
+sides = 16
+material = ExtResource("2_jpysu")

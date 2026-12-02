@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://1ao307x5lkyb"]
+
+[ext_resource type="Texture2D" uid="uid://nqhg6664sosx" path="res://assets/PSX Textures/512x512/Stone/PTP-Stone_08-512x512.png" id="1_75fip"]
+
+[resource]
+albedo_texture = ExtResource("1_75fip")
+emission_enabled = true
+emission = Color(0.525, 1, 0.25, 1)
+emission_energy_multiplier = 1.86

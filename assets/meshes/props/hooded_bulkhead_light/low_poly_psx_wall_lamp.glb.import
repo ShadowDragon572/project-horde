@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://chuyvha0ph1xw"
-path="res://.godot/imported/Barrel.glb-55f731a1234b3ac2aa1383569f578560.scn"
+uid="uid://bi41xy4ikeu0x"
+path="res://.godot/imported/low_poly_psx_wall_lamp.glb-c60617b08aa96724f88dd8305664e4fd.scn"
 
 [deps]
 
-source_file="res://assets/meshes/Barrel.glb"
-dest_files=["res://.godot/imported/Barrel.glb-55f731a1234b3ac2aa1383569f578560.scn"]
+source_file="res://assets/meshes/props/hooded_bulkhead_light/low_poly_psx_wall_lamp.glb"
+dest_files=["res://.godot/imported/low_poly_psx_wall_lamp.glb-c60617b08aa96724f88dd8305664e4fd.scn"]
 
 [params]
 
