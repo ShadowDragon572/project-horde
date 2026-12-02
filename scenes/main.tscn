@@ -1,10 +1,9 @@
 [gd_scene format=3 uid="uid://6rmipsv0dsde"]
 
 [ext_resource type="Shader" uid="uid://r8nbbpfg7e34" path="res://materials/shaders/main.gdshader" id="1_choun"]
-[ext_resource type="PackedScene" uid="uid://chi88cp2ximep" path="res://scenes/main_level.tscn" id="1_o5qli"]
-[ext_resource type="Texture2D" uid="uid://dbljfr8e0f8sl" path="res://assets/color_pallets/(26)ennis-blade-extended-cut-1x.png" id="2_choun"]
 [ext_resource type="Texture2D" uid="uid://d0ungybdv4tyj" path="res://assets/icons/White Crosshair.png" id="2_tipki"]
 [ext_resource type="Script" uid="uid://cuxpg2ibbcm7k" path="res://scripts/gui/hit_marker.gd" id="3_85g3d"]
+[ext_resource type="PackedScene" uid="uid://bx34vascwdaen" path="res://scenes/main_level_2.tscn" id="3_dp3eg"]
 [ext_resource type="Script" uid="uid://db87ra3nimnw2" path="res://scripts/gui/hud.gd" id="4_a8y0u"]
 [ext_resource type="Script" uid="uid://cqwcw8pitw2bg" path="res://scripts/gui/wave_hud.gd" id="4_choun"]
 [ext_resource type="Script" uid="uid://dfi2nl225qujr" path="res://scripts/gui/health_hud.gd" id="6_eb6dy"]
@@ -17,12 +16,16 @@
 [ext_resource type="Script" uid="uid://cy826g1frj35h" path="res://scripts/gui/stance_editor.gd" id="15_jkv2x"]
 [ext_resource type="Script" uid="uid://d0b4aun46i87" path="res://scripts/gui/stamina_bar.gd" id="16_stamina"]
 [ext_resource type="PackedScene" path="res://scenes/wave_banner.tscn" id="17_banner"]
+[ext_resource type="Script" uid="uid://dmgkufwsy6i1w" path="res://scripts/gui/interact_popup.gd" id="18_dp3eg"]
 [ext_resource type="PackedScene" path="res://scenes/pause_menu.tscn" id="18_pause"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_muem4"]
+load_path = "res://.godot/imported/(26)ennis-blade-extended-cut-1x.png-001075d8b72ef9c589f0fd27c53ff0dd.ctex"
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_tipki"]
 shader = ExtResource("1_choun")
 shader_parameter/num_colors = 26
-shader_parameter/PALETTE_TEXTURE = ExtResource("2_choun")
+shader_parameter/PALETTE_TEXTURE = SubResource("CompressedTexture2D_muem4")
 shader_parameter/dithering = true
 shader_parameter/dither_strength = 1.0
 
@@ -51,7 +54,7 @@ audio_listener_enable_3d = true
 size = Vector2i(960, 540)
 render_target_update_mode = 4
 
-[node name="MainControl" parent="SubViewportContainer/SubViewport" unique_id=921928881 instance=ExtResource("1_o5qli")]
+[node name="MainControl" parent="SubViewportContainer/SubViewport" unique_id=1690466147 instance=ExtResource("3_dp3eg")]
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=142171027]
 script = ExtResource("4_a8y0u")
@@ -458,3 +461,34 @@ text = "Back to the fight"
 
 [node name="PauseMenu" parent="HUD" unique_id=420226445 instance=ExtResource("18_pause")]
 unique_name_in_owner = true
+
+[node name="InteractPopup" type="Control" parent="HUD" unique_id=962984636]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 100)
+script = ExtResource("18_dp3eg")
+
+[node name="InteractLabel" type="Label" parent="HUD/InteractPopup" unique_id=819154307]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -106.0
+offset_top = -17.5
+offset_right = 106.0
+offset_bottom = 17.5
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_position = Vector2(-14.45, 0)
+text = "Object - Action"

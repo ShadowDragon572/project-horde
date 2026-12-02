@@ -6,6 +6,7 @@
 # extended with shooting and reloading.
 # extended with stances: two hands, two loadouts.
 extends CharacterBody3D
+class_name Player
 
 signal health_changed(current: int, maximum: int)
 ## Sent when stamina goes up or down. Not sent on frames where it didn't change.
@@ -14,8 +15,10 @@ signal stamina_changed(current: float, maximum: float)
 signal exhausted_changed(is_exhausted: bool)
 signal died
 signal xp_changed(current: int, needed: int, level: int)
+signal souls_changed(current: int)
 signal upgrade_offered(choices: Array)
 signal enemy_hit
+signal interact_target_changed(gate: Gate)
 
 const TRACER = preload("res://scenes/tracer.tscn")
 const IMPACT_SPARKS = preload("uid://cqo5evxl2clh0")
@@ -133,6 +136,10 @@ const ENEMY_SPARK_COLOR := Color(1.0, 0.25, 0.2)
 ## Pickups within this many seconds chain into a rising pitch.
 @export var pickup_chain_window : float = 0.8
 
+@export_group("Currency")
+
+@export var souls: int = 1000
+
 var mouse_captured : bool = false
 var look_rotation : Vector2
 var move_speed : float = 0.0
@@ -163,11 +170,14 @@ var current_choices : Array = []
 var pickup_chain : int = 0
 var last_pickup_time : float = -100.0
 
+
+
 @onready var head: Node3D = $Head
 @onready var collider: CollisionShape3D = $Collider
 
 @onready var ray_cast_3d: RayCast3D = %RayCast3D
 @onready var ray_cast_end: Node3D = %RayCastEnd
+@onready var interact_ray: RayCast3D = %InteractRay
 @onready var camera: Camera3D = $Head/Camera3D
 @onready var hand_left: Hand = %HandLeft
 @onready var hand_right: Hand = %HandRight
@@ -175,6 +185,7 @@ var last_pickup_time : float = -100.0
 
 @onready var hit_sound: AudioStreamPlayer = %HitSound
 
+var current_target: Interactable = null
 
 func _ready() -> void:
 	check_input_mappings()
@@ -227,7 +238,35 @@ func _physics_process(delta: float) -> void:
 	_apply_movement(delta)
 	_apply_gravity(delta)
 	move_and_slide()
+	
+	var new_target: Interactable = null
+	if interact_ray.is_colliding():
+		var interact_collider = interact_ray.get_collider()
+		if interact_collider is Interactable and interact_collider.can_interact == true:
+			new_target = interact_collider
+	if new_target != current_target:
+		current_target = new_target
+		interact_target_changed.emit(current_target)
+	
+	if Input.is_action_just_pressed("interact") and current_target != null:
+		current_target.interact(self)
+		if current_target.is_queued_for_deletion():
+			current_target = null
+			interact_target_changed.emit(current_target)
+			
+	
+# Souls
 
+func spend_souls(amount) -> bool:
+	# Player has enough souls to spend
+	if amount <= souls:
+		souls -= amount
+		souls_changed.emit(souls)
+		return true
+	return false
+
+func add_souls(amount):
+	pass
 
 # Weapons
 

@@ -38,7 +38,9 @@
 [ext_resource type="PackedScene" uid="uid://ud4t36x0ghft" path="res://scenes/prop_scenes/cinder_pallet.tscn" id="29_nwpbc"]
 [ext_resource type="PackedScene" uid="uid://bucu3cdjnkaae" path="res://scenes/prop_scenes/shipping_container.tscn" id="29_v7n7g"]
 [ext_resource type="PackedScene" uid="uid://bklckv5pagtqx" path="res://scenes/prop_scenes/work_light.tscn" id="30_66c7h"]
+[ext_resource type="PackedScene" uid="uid://co0i1njrl6lwq" path="res://scenes/prop_scenes/vending_machine.tscn" id="33_oudfb"]
 [ext_resource type="PackedScene" uid="uid://c2641te8ouhep" path="res://scenes/prop_scenes/cooling_towers.tscn" id="33_oxhq1"]
+[ext_resource type="PackedScene" uid="uid://d2lqs3h3qqe83" path="res://scenes/gate.tscn" id="38_jlw8n"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rg8a4"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -190,6 +192,9 @@ size = Vector3(6.375, 14.638916, 4.775635)
 [sub_resource type="BoxShape3D" id="BoxShape3D_oxhq1"]
 size = Vector3(6.0803223, 14.638916, 10.644531)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_dqngk"]
+size = Vector3(0.30371094, 7.203369, 24.387695)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5ro2l"]
 transparency = 1
 albedo_color = Color(3.85046e-07, 0.6259183, 0.31053784, 0.4745098)
@@ -235,7 +240,7 @@ shader_parameter/FoamSize = 0.5
 shader_parameter/WaterOpacity = 1.0
 shader_parameter/FoamGlowIntensity = 0.25
 
-[node name="MainLevel2" type="Node3D" unique_id=1690466147]
+[node name="MainControl" type="Node3D" unique_id=1690466147]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2108884489]
 environment = SubResource("Environment_6hvvf")
@@ -525,11 +530,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.431534, 1.6242211, 0)
 size = Vector3(1.1277161, 1.4756303, 35.75293)
 material = ExtResource("2_3bncu")
 
-[node name="CSGBox3D34" type="CSGBox3D" parent="NavigationRegion3D/Main/CSGBox3D29" unique_id=249577155]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8719635, 3.8445108, 0)
-size = Vector3(8.002977, 5.9162097, 9.177734)
-material = ExtResource("2_3bncu")
-
 [node name="CSGBox3D31" type="CSGBox3D" parent="NavigationRegion3D/Main/CSGBox3D29" unique_id=1966438795]
 transform = Transform3D(0.94300324, -0.33278358, 0, 0.33278358, 0.94300324, 0, 0, 0, 1, -7.664955, 2.0812128, -10)
 operation = 2
@@ -540,6 +540,16 @@ material = ExtResource("2_3bncu")
 transform = Transform3D(0.94300324, -0.33278358, 0, 0.33278358, 0.94300324, 0, 0, 0, 1, -7.665, 2.081, 10)
 operation = 2
 size = Vector3(7.224, 4.835, 5)
+material = ExtResource("2_3bncu")
+
+[node name="CSGBox3D34" type="CSGBox3D" parent="NavigationRegion3D/Main" unique_id=249577155]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.883919, 5.7507133, 63.777756)
+size = Vector3(8.002977, 5.9162097, 9.177734)
+material = ExtResource("3_w4vbw")
+
+[node name="CSGBox3D36" type="CSGBox3D" parent="NavigationRegion3D/Main" unique_id=1896566733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.883919, 9.175882, 63.777756)
+size = Vector3(10, 1, 11.178)
 material = ExtResource("2_3bncu")
 
 [node name="CSGBox3D35" type="CSGBox3D" parent="NavigationRegion3D/Main" unique_id=713371021]
@@ -4279,11 +4289,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.4108276, 1.7133312, 21.1764
 size = Vector3(0.3, 1.3000001, 5.0184326)
 material = ExtResource("2_3bncu")
 
-[node name="CSGBox3D13" type="CSGBox3D" parent="NavigationRegion3D/Bridge/Balcony" unique_id=977494356]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7021394, 2.641058, 20.186325)
-size = Vector3(1.00542, 3.1554534, 2.360321)
-material = ExtResource("1_6hvvf")
-
 [node name="CSGBox3D11" type="CSGBox3D" parent="NavigationRegion3D/Bridge/Balcony" unique_id=2021735637]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9391727, 1.7133312, 23.535622)
 size = Vector3(17, 1.3000001, 0.3)
@@ -4313,6 +4318,15 @@ material = ExtResource("1_26vhg")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.164154, 0.06083107, 20.690147)
 size = Vector3(41.448, 2, 6)
 material = ExtResource("1_26vhg")
+
+[node name="VendingMachine" parent="NavigationRegion3D/Bridge/Balcony" unique_id=605040616 instance=ExtResource("33_oudfb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.346232, 1.1156349, 20.27964)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="NavigationRegion3D/Bridge/Balcony" unique_id=207112991]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.750736, 5.856447, 4.961521)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Bridge/Balcony/StaticBody3D" unique_id=2011888929]
+shape = SubResource("BoxShape3D_dqngk")
 
 [node name="Ramp" type="CSGCombiner3D" parent="NavigationRegion3D/Bridge" unique_id=1912473838]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.351322, 0, -19.461063)
@@ -4476,17 +4490,6 @@ material = ExtResource("1_26vhg")
 [node name="PlaceHolders" type="CSGCombiner3D" parent="NavigationRegion3D" unique_id=1673596739]
 
 [node name="Gates" type="CSGCombiner3D" parent="NavigationRegion3D/PlaceHolders" unique_id=1939267849]
-
-[node name="CSGBox3D" type="CSGBox3D" parent="NavigationRegion3D/PlaceHolders/Gates" unique_id=887059081]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4165554, 5.201291, 44.151844)
-size = Vector3(9.963409, 8.400391, 1)
-material = SubResource("StandardMaterial3D_5ro2l")
-
-[node name="OmniLight3D" type="OmniLight3D" parent="NavigationRegion3D/PlaceHolders/Gates/CSGBox3D" unique_id=1633166051]
-light_color = Color(0, 0.627451, 0.30980393, 1)
-light_energy = 3.0
-shadow_enabled = true
-omni_range = 14.445
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="NavigationRegion3D/PlaceHolders/Gates" unique_id=1731728521]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12.0787525, 5.201291, 20.043259)
@@ -4797,8 +4800,14 @@ height = 0.64105225
 sides = 16
 material = SubResource("ShaderMaterial_664p0")
 
+[node name="Gates" type="Node3D" parent="NavigationRegion3D" unique_id=1233974365]
+
+[node name="Gate" parent="NavigationRegion3D/Gates" unique_id=1897375383 instance=ExtResource("38_jlw8n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.399548, 4.9517317, 45.01446)
+cost = 600
+
 [node name="ProtoController" parent="." unique_id=515350423 instance=ExtResource("1_rg8a4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.563416, 1.3139153, -61.275887)
+transform = Transform3D(0.76604444, 0, -0.6427876, 0, 1, 0, 0.6427876, 0, 0.76604444, -10.304093, 1.3139153, 91.608)
 can_freefly = true
 
 [node name="Streetlight21" parent="." unique_id=1272962962 instance=ExtResource("2_6hvvf")]

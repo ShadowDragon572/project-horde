@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://d2lqs3h3qqe83"]
+
+[ext_resource type="Script" uid="uid://djvauiuws11sx" path="res://scripts/gate.gd" id="1_xfvdi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5ro2l"]
+size = Vector3(10, 8, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xn734"]
+transparency = 1
+albedo_color = Color(0, 0.627451, 0.30980393, 0.4745098)
+
+[node name="Gate" type="StaticBody3D" unique_id=1897375383]
+script = ExtResource("1_xfvdi")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1861053477]
+shape = SubResource("BoxShape3D_5ro2l")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1324465648]
+size = Vector3(10, 8, 1)
+material = SubResource("StandardMaterial3D_xn734")

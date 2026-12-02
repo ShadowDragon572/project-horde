@@ -6,6 +6,9 @@
 [ext_resource type="Material" uid="uid://c14pntix38ye6" path="res://materials/MAT_Concrete_Blue2.tres" id="4_u0a38"]
 [ext_resource type="Material" uid="uid://b7cywa57fidnc" path="res://materials/MAT_Electricity_Glow.tres" id="5_gk7qu"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_5ro2l"]
+size = Vector3(5.411133, 6.123535, 6.4768066)
+
 [node name="Generator" type="CSGCombiner3D" unique_id=1209834254]
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1614452192]
@@ -89,3 +92,10 @@ light_color = Color(1, 0.948, 0.48000002, 1)
 light_energy = 3.0
 omni_range = 7.0
 omni_attenuation = 0.6
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1432151584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.418898, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=56022387]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.86157227, 0)
+shape = SubResource("BoxShape3D_5ro2l")
