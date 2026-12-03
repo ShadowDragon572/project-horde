@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://cadw0ymn6i8m1" path="res://assets/audio/gate_burn.mp3" id="3_hudsw"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_5ro2l"]
+resource_local_to_scene = true
 size = Vector3(10, 8, 1)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_xwxio"]
@@ -37,7 +38,7 @@ shader_parameter/contact_distance = 0.6
 shader_parameter/contact_strength = 0.8
 shader_parameter/dissolve_amount = 0.0
 shader_parameter/dissolve_direction = Vector3(0, 1, 0)
-shader_parameter/front_extent = 4.2
+shader_parameter/front_extent = 4.0
 shader_parameter/noise_amount = 0.35
 shader_parameter/noise_scale = 1.5
 shader_parameter/seed = 0.0
@@ -45,8 +46,16 @@ shader_parameter/edge_width = 0.12
 shader_parameter/edge_color = Color(0.7, 1, 0.6, 1)
 shader_parameter/edge_energy = 4.0
 
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_dp3eg"]
+random_pitch = 1.0656005
+random_volume_offset_db = 2.0
+streams_count = 1
+stream_0/stream = ExtResource("3_hudsw")
+
 [node name="Gate" type="StaticBody3D" unique_id=1897375383]
 script = ExtResource("1_xfvdi")
+door_id = null
+connects = null
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1861053477]
 unique_name_in_owner = true
@@ -58,5 +67,12 @@ material = SubResource("ShaderMaterial_xwxio")
 
 [node name="GateOpenSound" type="AudioStreamPlayer3D" parent="." unique_id=330872771]
 unique_name_in_owner = true
-stream = ExtResource("3_hudsw")
+stream = SubResource("AudioStreamRandomizer_dp3eg")
 bus = &"SFX"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=494837968]
+unique_name_in_owner = true
+light_color = Color(0, 0.627451, 0.30980393, 1)
+light_energy = 3.0
+shadow_enabled = true
+omni_range = 14.445

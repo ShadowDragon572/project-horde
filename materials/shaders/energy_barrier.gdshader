@@ -16,7 +16,7 @@ shader_type spatial;
 render_mode unshaded, cull_back, depth_draw_never, blend_mix, shadows_disabled;
 
 uniform sampler2D depth_texture : hint_depth_texture, filter_nearest;
-uniform sampler2D screen_texture : hint_screen_texture, filter_linear_mipmap;
+uniform sampler2D screen_texture : hint_screen_texture, filter_linear;
 
 group_uniforms barrier;
 // Main colour of the barrier. Change it per zone (fire, water, air, electro).

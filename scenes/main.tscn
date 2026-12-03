@@ -28,6 +28,8 @@ shader_parameter/num_colors = 26
 shader_parameter/PALETTE_TEXTURE = SubResource("CompressedTexture2D_muem4")
 shader_parameter/dithering = true
 shader_parameter/dither_strength = 1.0
+shader_parameter/use_palette = false
+shader_parameter/color_depth = 16.0
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_0e4v7"]
 random_pitch = 1.0656005

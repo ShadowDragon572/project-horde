@@ -41,6 +41,7 @@ stream_1/stream = ExtResource("11_ue3g7")
 [node name="ProtoController" type="CharacterBody3D" unique_id=515350423 groups=["player"]]
 script = ExtResource("1_ucva2")
 pickup_sound = ExtResource("2_ue3g7")
+souls = 100000
 
 [node name="Mesh" type="MeshInstance3D" parent="." unique_id=1620022647]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
