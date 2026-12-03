@@ -12,7 +12,7 @@ func _ready() -> void:
 
 func _on_interact_target_changed(target : Interactable) -> void:
 	if target != null:
-		interact_label.text = target.get_prompt()
+		interact_label.text = "[%s] %s" % [UIKit.key_text("interact"), target.get_prompt()]
 		show()
 	else:
 		hide()

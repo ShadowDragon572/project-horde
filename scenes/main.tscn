@@ -474,21 +474,26 @@ grow_horizontal = 2
 grow_vertical = 2
 offset_transform_enabled = true
 offset_transform_position = Vector2(0, 100)
+mouse_filter = 2
 script = ExtResource("18_dp3eg")
 
-[node name="InteractLabel" type="Label" parent="HUD/InteractPopup" unique_id=819154307]
-unique_name_in_owner = true
+[node name="PanelContainer" type="PanelContainer" parent="HUD/InteractPopup" unique_id=1674036234]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -106.0
-offset_top = -17.5
-offset_right = 106.0
-offset_bottom = 17.5
+offset_left = -115.0
+offset_top = -31.5
+offset_right = 115.0
+offset_bottom = 31.5
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
+
+[node name="InteractLabel" type="Label" parent="HUD/InteractPopup/PanelContainer" unique_id=819154307]
+unique_name_in_owner = true
+layout_mode = 2
 offset_transform_position = Vector2(-14.45, 0)
 text = "Object - Action"

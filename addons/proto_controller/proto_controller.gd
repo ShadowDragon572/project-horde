@@ -239,6 +239,8 @@ func _physics_process(delta: float) -> void:
 	_apply_gravity(delta)
 	move_and_slide()
 	
+	# Hover Interactions
+	
 	var new_target: Interactable = null
 	if interact_ray.is_colliding():
 		var interact_collider = interact_ray.get_collider()
