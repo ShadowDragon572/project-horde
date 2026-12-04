@@ -2,15 +2,21 @@
 
 [ext_resource type="Script" uid="uid://dci5kloy6xot4" path="res://scripts/interactables/weapon_buy.gd" id="1_68xef"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_candi"]
+size = Vector3(1.6, 0.9, 1)
+
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_5ro2l"]
 height = 1.2
 radius = 0.4
 
 [node name="WeaponBuy" type="StaticBody3D" unique_id=719499576]
+collision_layer = 2
+collision_mask = 0
 script = ExtResource("1_68xef")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1038987488]
-shape = SubResource("CylinderShape3D_5ro2l")
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1235269113]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0500001, 0)
+shape = SubResource("BoxShape3D_candi")
 
 [node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=1867592216]
 radius = 0.3
@@ -40,3 +46,8 @@ light_energy = 3.0
 shadow_enabled = true
 omni_range = 28.394
 omni_attenuation = 0.5
+
+[node name="PedestalBody" type="StaticBody3D" parent="." unique_id=1225661393]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PedestalBody" unique_id=1038987488]
+shape = SubResource("CylinderShape3D_5ro2l")

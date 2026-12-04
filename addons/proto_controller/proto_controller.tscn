@@ -69,6 +69,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -40)
 [node name="InteractRay" type="RayCast3D" parent="Head/Camera3D" unique_id=2111647876]
 unique_name_in_owner = true
 target_position = Vector3(0, 0, -3)
+collision_mask = 3
 
 [node name="ViewModel" type="Node3D" parent="Head/Camera3D" unique_id=1083651931]
 
