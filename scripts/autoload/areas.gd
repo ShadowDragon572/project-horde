@@ -16,9 +16,10 @@ func unlock_area(area_id: StringName):
 	unlocked_areas.append(area_id)
 	area_unlocked.emit(area_id)
 
+# When player interacts and purchases door
 func open_door(door_id: StringName, areas: Array[StringName]):
-	if door_id in unlocked_doors:
-		return
+	# Return if door was already checked
+	if door_id in unlocked_doors: return
 		
 	unlocked_doors.append(door_id)
 	door_opened.emit(door_id)

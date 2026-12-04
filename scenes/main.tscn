@@ -18,6 +18,7 @@
 [ext_resource type="PackedScene" path="res://scenes/wave_banner.tscn" id="17_banner"]
 [ext_resource type="Script" uid="uid://dmgkufwsy6i1w" path="res://scripts/gui/interact_popup.gd" id="18_dp3eg"]
 [ext_resource type="PackedScene" path="res://scenes/pause_menu.tscn" id="18_pause"]
+[ext_resource type="Script" uid="uid://c5l8ppsp2no8i" path="res://scripts/gui/soul_hud.gd" id="19_0ld40"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_muem4"]
 load_path = "res://.godot/imported/(26)ennis-blade-extended-cut-1x.png-001075d8b72ef9c589f0fd27c53ff0dd.ctex"
@@ -499,3 +500,31 @@ unique_name_in_owner = true
 layout_mode = 2
 offset_transform_position = Vector2(-14.45, 0)
 text = "Object - Action"
+
+[node name="SoulHUD" type="Control" parent="HUD" unique_id=307853587]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 40.0
+grow_horizontal = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-30.7, 29.11)
+script = ExtResource("19_0ld40")
+
+[node name="PanelContainer" type="PanelContainer" parent="HUD/SoulHUD" unique_id=2107209466]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -204.0
+offset_bottom = 63.0
+grow_horizontal = 0
+
+[node name="SoulLabel" type="Label" parent="HUD/SoulHUD/PanelContainer" unique_id=408819347]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Souls: 12000"
