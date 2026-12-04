@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d2lqs3h3qqe83"]
 
-[ext_resource type="Script" uid="uid://djvauiuws11sx" path="res://scripts/gate.gd" id="1_xfvdi"]
+[ext_resource type="Script" uid="uid://djvauiuws11sx" path="res://scripts/interactables/gate.gd" id="1_xfvdi"]
 [ext_resource type="Shader" uid="uid://dlphpp7dsompq" path="res://materials/shaders/energy_barrier.gdshader" id="2_xwxio"]
 [ext_resource type="AudioStream" uid="uid://cadw0ymn6i8m1" path="res://assets/audio/gate_burn.mp3" id="3_hudsw"]
 
@@ -54,8 +54,6 @@ stream_0/stream = ExtResource("3_hudsw")
 
 [node name="Gate" type="StaticBody3D" unique_id=1897375383]
 script = ExtResource("1_xfvdi")
-door_id = null
-connects = null
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1861053477]
 unique_name_in_owner = true

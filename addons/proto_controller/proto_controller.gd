@@ -249,13 +249,16 @@ func _physics_process(delta: float) -> void:
 	if new_target != current_target:
 		current_target = new_target
 		interact_target_changed.emit(current_target)
-	
-	if Input.is_action_just_pressed("interact") and current_target != null:
-		current_target.interact(self)
-		if current_target.is_queued_for_deletion():
-			current_target = null
-			interact_target_changed.emit(current_target)
+		
+	if current_target != null:
+		if Input.is_action_just_pressed("interact"):
+			current_target.interact(self)
+		elif Input.is_action_just_pressed("interact_alt"):
+			current_target.interact_alt(self)
 			
+		if current_target.is_queued_for_deletion():
+				current_target = null
+				interact_target_changed.emit(current_target)
 	
 # Souls
 

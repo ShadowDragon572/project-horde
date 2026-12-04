@@ -42,6 +42,9 @@
 [ext_resource type="PackedScene" uid="uid://co0i1njrl6lwq" path="res://scenes/prop_scenes/vending_machine.tscn" id="33_oudfb"]
 [ext_resource type="PackedScene" uid="uid://c2641te8ouhep" path="res://scenes/prop_scenes/cooling_towers.tscn" id="33_oxhq1"]
 [ext_resource type="PackedScene" uid="uid://d2lqs3h3qqe83" path="res://scenes/gate.tscn" id="38_jlw8n"]
+[ext_resource type="PackedScene" uid="uid://cjamklm4ivipc" path="res://scenes/weapon_buy.tscn" id="40_2kr1m"]
+[ext_resource type="Resource" uid="uid://xjk4frjmdg1x" path="res://weapons/pistol/pistol.tres" id="41_lacsb"]
+[ext_resource type="Resource" uid="uid://pkqevebipfty" path="res://weapons/rifle/rifle.tres" id="42_f7xj8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rg8a4"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -4491,18 +4494,6 @@ material = ExtResource("1_26vhg")
 
 [node name="Weapons" type="CSGCombiner3D" parent="NavigationRegion3D/PlaceHolders" unique_id=617219510]
 
-[node name="CSGBox3D" type="CSGBox3D" parent="NavigationRegion3D/PlaceHolders/Weapons" unique_id=1884667720]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.77027, 3.9135299, 63.892868)
-size = Vector3(3, 2.126504, 3)
-material = SubResource("StandardMaterial3D_rg8a4")
-
-[node name="OmniLight3D" type="OmniLight3D" parent="NavigationRegion3D/PlaceHolders/Weapons/CSGBox3D" unique_id=638618285]
-light_color = Color(0.8450521, 0.45325512, 1, 1)
-light_energy = 3.0
-shadow_enabled = true
-omni_range = 28.394
-omni_attenuation = 0.5
-
 [node name="CSGBox3D2" type="CSGBox3D" parent="NavigationRegion3D/PlaceHolders/Weapons" unique_id=1242810774]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -62.809998, 2.5636, 23.44374)
 size = Vector3(3, 2.126504, 3)
@@ -4717,6 +4708,16 @@ transform = Transform3D(2.1213202, 0, -2.1213202, 0, 3, 0, 2.1213202, 0, 2.12132
 
 [node name="Streetlight32" parent="NavigationRegion3D/Lamps" unique_id=593285867 instance=ExtResource("2_6hvvf")]
 transform = Transform3D(2.1213202, 0, 2.1213202, 0, 3, 0, -2.1213202, 0, 2.1213202, 35.912724, 0.9921185, -51.301495)
+
+[node name="WeaponBuys" type="Node3D" parent="NavigationRegion3D" unique_id=1037579368]
+
+[node name="WeaponBuy" parent="NavigationRegion3D/WeaponBuys" unique_id=719499576 instance=ExtResource("40_2kr1m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.762257, 3.4144578, 63.886086)
+weapon = ExtResource("41_lacsb")
+
+[node name="WeaponBuy2" parent="NavigationRegion3D/WeaponBuys" unique_id=1135733050 instance=ExtResource("40_2kr1m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.77027, 3.4079323, 53.56252)
+weapon = ExtResource("42_f7xj8")
 
 [node name="Gates" type="Node3D" parent="." unique_id=1233974365]
 

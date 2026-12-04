@@ -23,8 +23,7 @@ func _apply_size(value: Vector3):
 
 func _set_size(value: Vector3) -> void:
 	size = value
-	if not is_node_ready():
-		return
+	if not is_node_ready(): return
 	_apply_size(value)
 
 # Gates are grouped outside NavRegion, during runtime add a box where in place of it to block enemies

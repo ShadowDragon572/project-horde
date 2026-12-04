@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://cjamklm4ivipc"]
+
+[ext_resource type="Script" uid="uid://dci5kloy6xot4" path="res://scripts/interactables/weapon_buy.gd" id="1_68xef"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_5ro2l"]
+height = 1.2
+radius = 0.4
+
+[node name="WeaponBuy" type="StaticBody3D" unique_id=719499576]
+script = ExtResource("1_68xef")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1038987488]
+shape = SubResource("CylinderShape3D_5ro2l")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=1867592216]
+radius = 0.3
+height = 0.8
+sides = 16
+
+[node name="CSGCylinder3D3" type="CSGCylinder3D" parent="." unique_id=178764109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+radius = 0.4
+height = 0.2
+sides = 16
+
+[node name="CSGCylinder3D4" type="CSGCylinder3D" parent="." unique_id=297238829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+radius = 0.4
+height = 0.2
+sides = 16
+
+[node name="WeaponHolder" type="Marker3D" parent="." unique_id=81446194]
+unique_name_in_owner = true
+transform = Transform3D(4.4703484e-08, 0.99999994, 0, -0.99999994, 4.4703484e-08, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=2143842278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0112678, 0)
+light_color = Color(0.8450521, 0.45325512, 1, 1)
+light_energy = 3.0
+shadow_enabled = true
+omni_range = 28.394
+omni_attenuation = 0.5
