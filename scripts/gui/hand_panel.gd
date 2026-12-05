@@ -29,18 +29,19 @@ func _ready() -> void:
 		icon.get_parent().move_child(icon, -1)
 
 
-func bind(hand: Hand, manager: StanceManager) -> void:
+func bind(hand: Hand, loadout: Loadout) -> void:
 	hand.weapon_changed.connect(_on_weapon_changed)
 	hand.ammo_changed.connect(_on_ammo_changed)
 	hand.reload_started.connect(_on_reload_started)
 	hand.reload_finished.connect(_on_reload_finished)
-	manager.stance_changed.connect(_on_stance_changed)
+	loadout.changed.connect(_on_loadout_changed)
+
 	_show_reload_bar(false)
 	# The hand may already be holding something by the time we connect.
 	_on_weapon_changed(hand.weapon)
 	if hand.weapon:
 		_on_ammo_changed(hand.weapon.current_ammo, hand.magazine_size())
-	_on_stance_changed(manager.active, manager.active_stance())
+	_on_loadout_changed(loadout.is_two_handed())
 
 
 func _on_weapon_changed(weapon: WeaponData) -> void:
@@ -89,8 +90,8 @@ func _show_reload_bar(on: bool) -> void:
 	reload_bar.modulate.a = 1.0 if on else 0.0
 
 
-func _on_stance_changed(_index: int, stance: Stance) -> void:
-	_two_handed = stance.is_two_handed()
+func _on_loadout_changed(two_handed: bool) -> void:
+	_two_handed = two_handed
 	if side == Hand.Slot.LEFT:
 		# The two-handed weapon is shown on the right panel only.
 		visible = not _two_handed

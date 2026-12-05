@@ -1,9 +1,9 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://b1o76h1ow8eiv"]
 
-[ext_resource type="Script" path="res://scripts/gui/wave_banner.gd" id="1_banner"]
-[ext_resource type="Script" path="res://scripts/gui/controls_list.gd" id="2_controls"]
+[ext_resource type="Script" uid="uid://cwvi13upjye5g" path="res://scripts/gui/wave_banner.gd" id="1_banner"]
+[ext_resource type="Script" uid="uid://c6ewtrhlxs4km" path="res://scripts/gui/controls_list.gd" id="2_controls"]
 
-[node name="WaveBanner" type="Control"]
+[node name="WaveBanner" type="Control" unique_id=902847393]
 process_mode = 3
 layout_mode = 3
 anchors_preset = 15
@@ -14,7 +14,7 @@ grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("1_banner")
 
-[node name="Flash" type="ColorRect" parent="."]
+[node name="Flash" type="ColorRect" parent="." unique_id=1563740447]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 15
@@ -25,10 +25,11 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(1, 0.96, 0.88, 0)
 
-[node name="Banner" type="Label" parent="."]
+[node name="Banner" type="Label" parent="." unique_id=1604244535]
 unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0)
 layout_mode = 1
+anchors_preset = -1
 anchor_top = 0.28
 anchor_right = 1.0
 anchor_bottom = 0.28
@@ -41,8 +42,9 @@ text = "WAVE 1 COMPLETE"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="BreakBox" type="VBoxContainer" parent="."]
+[node name="BreakBox" type="VBoxContainer" parent="." unique_id=602093303]
 layout_mode = 1
+anchors_preset = -1
 anchor_left = 0.5
 anchor_top = 0.33
 anchor_right = 0.5
@@ -51,41 +53,41 @@ grow_horizontal = 2
 mouse_filter = 2
 theme_override_constants/separation = 16
 
-[node name="Prompt" type="PanelContainer" parent="BreakBox"]
+[node name="Prompt" type="PanelContainer" parent="BreakBox" unique_id=731757451]
 unique_name_in_owner = true
-visible = false
 layout_mode = 2
 size_flags_horizontal = 4
 mouse_filter = 2
 
-[node name="PromptLabel" type="Label" parent="BreakBox/Prompt"]
+[node name="PromptLabel" type="Label" parent="BreakBox/Prompt" unique_id=795451878]
 unique_name_in_owner = true
+visible = false
 layout_mode = 2
-text = "Next wave in 15   ·   [B] Change loadout   ·   [G] Ready"
+text = "Next wave in 15   ·   [G] Ready"
 horizontal_alignment = 1
 
-[node name="ControlsCard" type="PanelContainer" parent="BreakBox"]
+[node name="ControlsCard" type="PanelContainer" parent="BreakBox" unique_id=1443077697]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 size_flags_horizontal = 4
 mouse_filter = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="BreakBox/ControlsCard"]
+[node name="VBoxContainer" type="VBoxContainer" parent="BreakBox/ControlsCard" unique_id=995569312]
 layout_mode = 2
 mouse_filter = 2
 theme_override_constants/separation = 8
 
-[node name="Header" type="Label" parent="BreakBox/ControlsCard/VBoxContainer"]
+[node name="Header" type="Label" parent="BreakBox/ControlsCard/VBoxContainer" unique_id=348648343]
 layout_mode = 2
 theme_type_variation = &"HeaderLabel"
 text = "Controls"
 horizontal_alignment = 1
 
-[node name="ControlsList" type="GridContainer" parent="BreakBox/ControlsCard/VBoxContainer"]
+[node name="ControlsList" type="GridContainer" parent="BreakBox/ControlsCard/VBoxContainer" unique_id=1461488020]
 layout_mode = 2
 script = ExtResource("2_controls")
 
-[node name="Sound" type="AudioStreamPlayer" parent="."]
+[node name="Sound" type="AudioStreamPlayer" parent="." unique_id=1763474258]
 unique_name_in_owner = true
 process_mode = 3

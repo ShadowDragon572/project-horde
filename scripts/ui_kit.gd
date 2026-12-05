@@ -1,4 +1,4 @@
-## Small helpers shared by the HUD scripts (hand panels, quick swap, stance editor).
+## Small helpers shared by the HUD scripts (hand panels, controls list, wave banner).
 ## Everything here is static, so call it straight from the class: UIKit.key_text("reload_left").
 ## Looks (fonts, sizes, colors) live in res://assets/theme/main_theme.tres, not here.
 class_name UIKit

@@ -26,9 +26,6 @@ func refresh() -> void:
 		["Crouch", UIKit.key_text("crouch")],
 		["Fire left / right hand", "%s / %s" % [UIKit.key_text("fire_left"), UIKit.key_text("fire_right")]],
 		["Reload left / right hand", "%s / %s" % [UIKit.key_text("reload_left"), UIKit.key_text("reload_right")]],
-		["Next stance", UIKit.key_text("stance_swap")],
-		["Stance menu (hold)", UIKit.key_text("stance_menu")],
-		["Change loadout (between waves)", UIKit.key_text("open_loadout")],
 		["Ready for next wave", UIKit.key_text("ready_wave")],
 		["Pause", "Esc"],
 	]

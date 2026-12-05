@@ -53,13 +53,10 @@ static func apply(id: String, player) -> void:
 			player.reload_time_multiplier *= 0.85
 		"magazine":
 			player.magazine_bonus += 4
-			# Top up every owned gun so the extra rounds are usable right away.
-			for weapon in player.stance_manager.owned:
-				if weapon.kind == WeaponData.Kind.GUN and weapon.current_ammo >= 0:
-					weapon.current_ammo += 4
-			# Refresh the HUD for whatever is in each hand right now.
+			# Top up the guns in your hands and Refresh the HUD so the extra rounds are usable right away.
 			for hand in [player.hand_left, player.hand_right]:
 				if hand.weapon and hand.weapon.kind == WeaponData.Kind.GUN:
+					hand.weapon.current_ammo += 4
 					hand.ammo_changed.emit(hand.weapon.current_ammo, hand.magazine_size())
 		"health":
 			player.max_health += 20

@@ -4,12 +4,8 @@
 [ext_resource type="AudioStream" uid="uid://cq0n55r4xdqo0" path="res://assets/audio/PickUp.mp3" id="2_ue3g7"]
 [ext_resource type="Script" uid="uid://ccywghujjt584" path="res://scripts/hand.gd" id="3_h60nn"]
 [ext_resource type="Script" uid="uid://us70p5km5brg" path="res://scripts/camera_shake.gd" id="4_ue3g7"]
-[ext_resource type="Script" uid="uid://dakeuvjf6gm3v" path="res://scripts/stance_manager.gd" id="4_ujot4"]
-[ext_resource type="Script" uid="uid://7kqtc7vnyhgi" path="res://weapons/stance.gd" id="5_ths8c"]
-[ext_resource type="Resource" uid="uid://d10ttrhahs6o7" path="res://weapons/stance_1.tres" id="6_x436g"]
-[ext_resource type="Resource" uid="uid://b7l0f7d22nn30" path="res://weapons/stance_2.tres" id="7_q1ipm"]
-[ext_resource type="Resource" uid="uid://cleh6xonaftti" path="res://weapons/stance_3.tres" id="8_x436g"]
-[ext_resource type="Resource" uid="uid://c575e8q4y0ute" path="res://weapons/stance_4.tres" id="9_q1ipm"]
+[ext_resource type="Script" uid="uid://bgslkivcg87ld" path="res://scripts/loadout.gd" id="5_1tksx"]
+[ext_resource type="Resource" uid="uid://pkqevebipfty" path="res://weapons/rifle/rifle.tres" id="6_ths8c"]
 [ext_resource type="AudioStream" uid="uid://b51feee50wq2e" path="res://assets/audio/Hit1.mp3" id="10_q1ipm"]
 [ext_resource type="AudioStream" uid="uid://bj2sd1gyt8q73" path="res://assets/audio/Hit2.mp3" id="11_ue3g7"]
 
@@ -139,9 +135,10 @@ spot_angle = 46.210667
 [node name="CameraShake" type="Node" parent="Head/Camera3D" unique_id=1932751590]
 script = ExtResource("4_ue3g7")
 
-[node name="StanceManager" type="Node" parent="." unique_id=255853924]
-script = ExtResource("4_ujot4")
-starting_stances = Array[ExtResource("5_ths8c")]([ExtResource("6_x436g"), ExtResource("7_q1ipm"), ExtResource("8_x436g"), ExtResource("9_q1ipm")])
+[node name="Loadout" type="Node" parent="." unique_id=255853924]
+unique_name_in_owner = true
+script = ExtResource("5_1tksx")
+starting_right = ExtResource("6_ths8c")
 
 [node name="HitSound" type="AudioStreamPlayer" parent="." unique_id=495262943]
 unique_name_in_owner = true

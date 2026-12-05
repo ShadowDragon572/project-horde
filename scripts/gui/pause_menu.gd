@@ -1,7 +1,7 @@
 ## Esc opens this instead of quitting: Resume, Controls, Quit.
 ## It pauses the tree, so the wave countdown and enemies stop too.
-## Esc is ignored while another screen already owns the game (stance editor, upgrade
-## menu, Tab menu, death screen); those handle Esc themselves or don't need it.
+## Esc is ignored while another screen already owns the game (upgrade menu,
+## death screen); those handle Esc themselves or don't need it.
 extends Control
 
 ## hud.gd listens to these to fade the rest of the HUD out behind the menu.
@@ -42,12 +42,12 @@ func _unhandled_input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 
 
-## Something else already has the screen if the tree is paused (stance editor,
-## upgrade menu), the Tab menu is open, or the player is dead.
+## Something else already has the screen if the tree is paused (upgrade menu)
+## or the player is dead.
 func _can_pause() -> bool:
 	if get_tree().paused:
 		return false
-	if _player and (_player.is_dead or _player.stance_manager.ui_open):
+	if _player and _player.is_dead:
 		return false
 	return true
 

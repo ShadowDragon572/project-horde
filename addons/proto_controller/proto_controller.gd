@@ -4,7 +4,7 @@
 # Happy prototyping!
 
 # extended with shooting and reloading.
-# extended with stances: two hands, two loadouts.
+# extended with a loadout: one pair of hands
 extends CharacterBody3D
 class_name Player
 
@@ -181,7 +181,7 @@ var last_pickup_time : float = -100.0
 @onready var camera: Camera3D = $Head/Camera3D
 @onready var hand_left: Hand = %HandLeft
 @onready var hand_right: Hand = %HandRight
-@onready var stance_manager: StanceManager = $StanceManager
+@onready var loadout: Loadout = %Loadout
 
 @onready var hit_sound: AudioStreamPlayer = %HitSound
 
@@ -194,7 +194,7 @@ func _ready() -> void:
 	ray_cast_3d.add_exception(self)
 	hand_left.player = self
 	hand_right.player = self
-	stance_manager.setup(hand_left, hand_right)
+	loadout.setup(hand_left, hand_right)
 	health = max_health
 	health_changed.emit(health, max_health)
 	stamina = max_stamina
@@ -276,13 +276,10 @@ func add_souls(amount):
 # Weapons
 
 func _handle_weapon_input() -> void:
-	if is_dead or stance_manager.ui_open or not mouse_captured:
+	if is_dead or not mouse_captured:
 		return
 
-	if Input.is_action_just_pressed("stance_swap"):
-		stance_manager.cycle()
-
-	if stance_manager.active_stance().is_two_handed():
+	if loadout.is_two_handed():
 		# One weapon, both hands: either button fires it, either key reloads it.
 		var held := Input.is_action_pressed("fire_left") or Input.is_action_pressed("fire_right")
 		var just := Input.is_action_just_pressed("fire_left") or Input.is_action_just_pressed("fire_right")

@@ -1,7 +1,7 @@
 ## The moment between waves:
 ## - a big "WAVE N COMPLETE" banner (with a sound and a soft flash) when a wave is cleared,
 ## - a smaller "WAVE N" banner when the next one starts,
-## - the break prompt with the countdown and the loadout / ready keys.
+## - the break prompt with the countdown and the ready keys.
 ## Finds the wave manager by its "wave_manager" group, like hud.gd finds the player.
 extends Control
 
@@ -42,7 +42,7 @@ var _banner_busy : bool = false # True while "WAVE N COMPLETE" is up. The prompt
 
 
 func _ready() -> void:
-	# Keep animating and reading keys while the tree is paused (stance editor, upgrade menu).
+		# Keep animating and reading keys while the tree is paused (upgrade menu).
 	# The scene also sets this, it's repeated here so it can't get lost.
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	banner.modulate.a = 0.0
@@ -62,22 +62,20 @@ func _ready() -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if not _can_use_break_keys():
 		return
-	if event.is_action_pressed("open_loadout"):
-		get_tree().call_group("stance_editor", "open")
-		get_viewport().set_input_as_handled()
-	elif event.is_action_pressed("ready_wave"):
+
+	if event.is_action_pressed("ready_wave"):
 		if _wave_manager.start_next_wave_now():
 			get_viewport().set_input_as_handled()
 
 
 ## The break keys only work during a break, and not while something else has the screen:
-## a paused tree (stance editor or upgrade menu), the Tab menu, or the death screen.
+## a paused tree (upgrade menu or pause menu) or the death screen.
 func _can_use_break_keys() -> bool:
 	if _wave_manager == null or not _wave_manager.is_on_break():
 		return false
 	if get_tree().paused:
 		return false
-	if _player and (_player.is_dead or _player.stance_manager.ui_open):
+	if _player and _player.is_dead:
 		return false
 	return true
 
@@ -107,14 +105,12 @@ func _on_wave_started(wave_number: int) -> void:
 
 
 func _on_countdown_changed(seconds_left: float) -> void:
-	var loadout_key := UIKit.key_text("open_loadout")
 	var ready_key := UIKit.key_text("ready_wave")
 	if _wave_manager.waiting_for_ready:
 		# Before wave 1 there's no clock: the run starts when the player is ready.
-		prompt_label.text = "Press [%s] to start   ·   [%s] Change loadout" % [ready_key, loadout_key]
+		prompt_label.text = "Press [%s] to start" % ready_key
 	else:
-		prompt_label.text = "Next wave in %d   ·   [%s] Change loadout   ·   [%s] Ready" % [
-			ceili(seconds_left), loadout_key, ready_key]
+		prompt_label.text = "Next wave in %d   ·   [%s] Ready" % [ceili(seconds_left), ready_key]
 	prompt.visible = not _banner_busy and _wave_manager.is_on_break()
 	# The controls card only shows during the first break, for new players.
 	controls_card.visible = _wave_manager.waiting_for_ready
@@ -132,7 +128,6 @@ func _show_banner(text: String, target_scale: float, on_done: Callable = Callabl
 	banner.scale = Vector2.ONE * start_scale
 	banner.modulate.a = 0.0
 
-	# ignore_time_scale: the Tab menu's slow motion must not stretch the banner.
 	_banner_tween = create_tween().set_ignore_time_scale(true).set_parallel(true)
 	_banner_tween.tween_property(banner, "scale", Vector2.ONE * target_scale, pop_time) \
 		.set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)

@@ -22,7 +22,7 @@ signal countdown_changed(seconds_left: float)  # Sent every frame during the bre
 @export_group("Waves")
 ## Hand-made waves, played in order. Every enemy scene in them must emit `died`, or the wave never ends.
 @export var waves: Array[WaveData] = []
-## Seconds of break after each cleared wave. The player can change loadout or skip it with "ready_wave".
+## Seconds of break after each cleared wave. The player can buy weapons or skip it.
 @export var time_between_waves := 15.0
 ## Before wave 1, wait for the player to press "ready_wave" instead of counting down,
 ## so new players have time to read the controls. Turn off to use first_break_time.
@@ -74,8 +74,8 @@ func _ready() -> void:
 
 # --- BREAK TIMER ---
 
-# This node pauses with the tree, so the countdown stops while the stance editor
-# (or the upgrade menu) has the game paused, and carries on from the same number after.
+# This node pauses with the tree, so the countdown stops while the upgrade menu
+# or pause menu is open, and carries on from the same number after.
 func _process(delta: float) -> void:
 	if intermission_left > 0.0:
 		# While waiting for ready the clock doesn't run, but the UI still gets updates.
@@ -92,7 +92,7 @@ func is_on_break() -> bool:
 
 
 ## Skips the rest of the break and starts the next wave right away.
-## Does nothing mid-wave or while the game is paused (stance editor or upgrade menu open).
+## Does nothing mid-wave or while the game is paused (upgrade menu or pause menu open).
 ## Returns true if a wave was started.
 func start_next_wave_now() -> bool:
 	if not is_on_break() or get_tree().paused:
@@ -269,6 +269,5 @@ func _finish_wave() -> void:
 		
 	wave_cleared.emit(current_wave)
 	intermission_left = time_between_waves  # Starts the break, which leads to the next wave.
-	# The stance editor no longer opens here. The break prompt (wave_banner.gd) lets the
-	# player open it with "open_loadout" instead.
+
  

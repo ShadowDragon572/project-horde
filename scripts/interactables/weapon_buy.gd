@@ -17,7 +17,7 @@ func _set_weapon(value: WeaponData) -> void:
 
 func _show_weapon():
 	if display_model:
-			display_model.queue_free()
+		display_model.queue_free()
 	
 	if weapon and weapon.viewmodel != null:
 		display_model = weapon.viewmodel.instantiate()
@@ -43,13 +43,10 @@ func interact_alt(player : Player) -> void:
 	_buy(player, Hand.Slot.LEFT)
 	
 func _buy(player : Player, side : Hand.Slot):
-		if weapon == null: return
-	
-		if player.spend_souls(cost):
-			var stances := player.stance_manager
-			var weapon_copy := stances.add_weapon(weapon)
-			stances.assign(stances.active, side, weapon_copy)
-			stances.apply_active()
-		else:
-			print("Not Enough Souls")
+	if weapon == null: return
+
+	if player.spend_souls(cost):
+		player.loadout.equip(side, weapon)
+	else:
+		print("Not Enough Souls")
 	
